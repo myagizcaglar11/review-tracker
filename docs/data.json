@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-16",
- "n": 11658,
+ "updated": "2026-11-23",
+ "n": 13240,
  "methods": {
-  "rules": 11538,
+  "rules": 13120,
   "ai": 120
  },
  "markets": [
@@ -12,7 +12,7 @@
   "au"
  ],
  "first_date": "2024-04-25",
- "last_date": "2026-11-15",
+ "last_date": "2026-11-22",
  "themes": {
   "ad_mismatch": {
    "label": "Ad is not the game",
@@ -74,27 +74,27 @@
    "key": "royal_match",
    "name": "Royal Match",
    "studio": "Dream Games",
-   "n": 2954,
-   "n_neg": 1029,
-   "n_pos": 1681,
-   "avg_rating": 3.45,
+   "n": 3434,
+   "n_neg": 1107,
+   "n_pos": 2057,
+   "avg_rating": 3.55,
    "by_store": {
     "app_store": 2113,
-    "google_play": 841
+    "google_play": 1321
    },
    "neg": {
-    "ad_mismatch": 22.9,
-    "save_king": 7.3,
-    "money": 32.3,
-    "difficulty": 15.5,
-    "boring": 7.0,
-    "bugs": 2.1
+    "ad_mismatch": 22.1,
+    "save_king": 6.9,
+    "money": 31.2,
+    "difficulty": 15.4,
+    "boring": 6.8,
+    "bugs": 2.2
    },
    "pos": {
-    "fun": 55.4,
-    "relaxing": 5.0,
-    "no_ads": 6.0,
-    "story_building": 0.4
+    "fun": 52.2,
+    "relaxing": 4.5,
+    "no_ads": 5.4,
+    "story_building": 0.3
    },
    "monthly": [
     {
@@ -330,21 +330,21 @@
     },
     {
      "month": "2026-11",
-     "n": 1157,
-     "n_neg": 232,
-     "n_pos": 858,
-     "avg_rating": 4.04,
+     "n": 1637,
+     "n_neg": 310,
+     "n_pos": 1234,
+     "avg_rating": 4.09,
      "neg": {
-      "ad_mismatch": 13.4,
-      "save_king": 5.2,
-      "money": 34.9,
-      "difficulty": 18.1,
-      "boring": 6.9,
-      "bugs": 3.4
+      "ad_mismatch": 12.9,
+      "save_king": 4.2,
+      "money": 30.3,
+      "difficulty": 16.8,
+      "boring": 6.1,
+      "bugs": 3.2
      },
      "pos": {
-      "fun": 42.1,
-      "relaxing": 4.0,
+      "fun": 40.8,
+      "relaxing": 3.5,
       "no_ads": 3.0,
       "story_building": 0.2
      }
@@ -353,185 +353,191 @@
    "quotes": {
     "money": [
      {
-      "date": "2026-11-14",
+      "date": "2026-11-21",
       "rating": 1,
-      "store": "app_store",
-      "text": "Over charge. Now when you select to pay you are overcharging, I will report to my credit you are scamming people"
+      "store": "google_play",
+      "text": "when this game first came out it was a great game to play, BUT all gone downhill, easy levels now harder to complete, coin return is poor, game makers now want…"
      },
      {
-      "date": "2026-11-14",
+      "date": "2026-11-21",
       "rating": 1,
-      "store": "app_store",
-      "text": "NOT the game. This is not the game they are showing as a preview. I’ve been playing for a few years and have exceeded 10,000 levels and have never played a…"
+      "store": "google_play",
+      "text": "it's a great game but I'm having issues with my $5 Google pay. it shows up in play store payment method, but there's nothing in Google pay when I'm trying to…"
      },
      {
-      "date": "2026-11-14",
-      "rating": 1,
-      "store": "app_store",
-      "text": "Shrinkflation!. I’ve been playing this game consistently since 2021, I just saw the Travel Deal that I usually purchase went from 14,000 coins to 7000 coins…"
+      "date": "2026-11-21",
+      "rating": 2,
+      "store": "google_play",
+      "text": "Fun game but too expensive, and not fun if you don't spend money. In addition to that, the ads they run in other games and apps are ridiculously long and…"
      }
     ],
     "difficulty": [
      {
-      "date": "2026-11-14",
-      "rating": 3,
+      "date": "2026-11-21",
+      "rating": 1,
       "store": "google_play",
-      "text": "less moves more work increase on the number of moves"
+      "text": "when this game first came out it was a great game to play, BUT all gone downhill, easy levels now harder to complete, coin return is poor, game makers now want…"
      },
      {
-      "date": "2026-11-14",
+      "date": "2026-11-20",
+      "rating": 2,
+      "store": "google_play",
+      "text": "the game is great and highly addictive, but the devs know that and try to fleece everyone blind, it's not like it's a high performance graphics game that cost…"
+     },
+     {
+      "date": "2026-11-20",
       "rating": 5,
       "store": "google_play",
-      "text": "The game is really good, but the higher levels become very difficult, which makes the game frustrating and boring. Please make the game easier and reduce the…"
-     },
-     {
-      "date": "2026-11-14",
-      "rating": 1,
-      "store": "app_store",
-      "text": "Getting worse. This game is getting worse. Increase to 1,900 coins (from 900) for a recharge was shameful then the latest is an increase to 1,900 coins (again…"
+      "text": "I love all versions of royal match. some are difficult and others a little easier. when you have not visited the game in few wks, they give you was free help…"
      }
     ],
     "fun": [
      {
-      "date": "2026-11-14",
-      "rating": 5,
-      "store": "app_store",
-      "text": "Fun Fun Fun. Super Challaging"
+      "date": "2026-11-21",
+      "rating": 1,
+      "store": "google_play",
+      "text": "when this game first came out it was a great game to play, BUT all gone downhill, easy levels now harder to complete, coin return is poor, game makers now want…"
      },
      {
-      "date": "2026-11-14",
+      "date": "2026-11-21",
       "rating": 5,
-      "store": "app_store",
-      "text": "العراق بغداد. لعبة ممتعة جدآ"
+      "store": "google_play",
+      "text": "nice game, very addictive but I'm not complaining 🫰"
      },
      {
-      "date": "2026-11-14",
+      "date": "2026-11-21",
       "rating": 5,
-      "store": "app_store",
-      "text": "❤️. لعبه ممتعه ومسليه ومافيش اي لحظة ملل"
+      "store": "google_play",
+      "text": "love the game. I recommend it 👍👍👍👍👍"
      }
     ],
     "relaxing": [
+     {
+      "date": "2026-11-20",
+      "rating": 5,
+      "store": "google_play",
+      "text": "Good for relaxation.... filled with fun, nice theme song."
+     },
+     {
+      "date": "2026-11-16",
+      "rating": 5,
+      "store": "google_play",
+      "text": "Royal Match is my best past time.. it is relaxing."
+     },
      {
       "date": "2026-11-15",
       "rating": 5,
       "store": "google_play",
       "text": "good game for stress reliever"
-     },
-     {
-      "date": "2026-11-14",
-      "rating": 5,
-      "store": "google_play",
-      "text": "Amazing Game – Royal Match! Royal Match is one of the best puzzle games I've ever played! It has beautiful graphics,colorful animations,challenging levels,and…"
-     },
-     {
-      "date": "2026-11-14",
-      "rating": 5,
-      "store": "google_play",
-      "text": "nice & relaxation game for stress free"
      }
     ],
     "no_ads": [
      {
-      "date": "2026-11-15",
-      "rating": 5,
+      "date": "2026-11-19",
+      "rating": 4,
       "store": "google_play",
-      "text": "good👍 you can play offline but no good for Clecktin free stuff"
+      "text": "Zero forced ads, works offline, & SO ADDICTIVE! I'm Lowkey obsessed w/ the music—it slaps way harder than it needs to 😅💃 Awesome graphics 🤓 & nonstop events.…"
      },
      {
-      "date": "2026-11-14",
-      "rating": 1,
-      "store": "app_store",
-      "text": "What is the point. The best thing about this game is there’s no ad’s . But it sucks that the more levels you pass the less bonus items you get, and btw how…"
-     },
-     {
-      "date": "2026-11-14",
+      "date": "2026-11-18",
       "rating": 5,
       "store": "google_play",
-      "text": "Great game with no annoying ads"
+      "text": "Fun, no ads, just straight puzzles!"
+     },
+     {
+      "date": "2026-11-17",
+      "rating": 5,
+      "store": "google_play",
+      "text": "great game, no ads, can do the whole thing f2p."
      }
     ],
     "ad_mismatch": [
      {
-      "date": "2026-11-15",
-      "rating": 2,
-      "store": "google_play",
-      "text": "nothing like what it shows on the preview. it is only once in a while not the whole game. very disappointing"
-     },
-     {
-      "date": "2026-11-14",
-      "rating": 1,
-      "store": "app_store",
-      "text": "NOT the game. This is not the game they are showing as a preview. I’ve been playing for a few years and have exceeded 10,000 levels and have never played a…"
-     },
-     {
-      "date": "2026-11-14",
+      "date": "2026-11-21",
       "rating": 1,
       "store": "google_play",
-      "text": "the ads are very obviously fake, one ad shows the \"save the king\" levels on a blurred website."
+      "text": "this is not what I expected when I installed this game.. it's not like what I see in the ads"
+     },
+     {
+      "date": "2026-11-20",
+      "rating": 1,
+      "store": "google_play",
+      "text": "Worst game ever, nothing like shown in the commercials, it is a pathetic catfish to download it, and they have the audacity to say that the game is like what…"
+     },
+     {
+      "date": "2026-11-20",
+      "rating": 4,
+      "store": "google_play",
+      "text": "The game is good but what we see in the ads is a little different. We see the king running away from the monster to save it but it doesn't come back quickly.…"
      }
     ],
     "save_king": [
      {
-      "date": "2026-11-14",
+      "date": "2026-11-20",
+      "rating": 5,
+      "store": "google_play",
+      "text": "This is very best game I have ever played better than candy crush saga and I love in this game is that is king's nightmare and I love also to design Robert…"
+     },
+     {
+      "date": "2026-11-16",
+      "rating": 4,
+      "store": "google_play",
+      "text": "The 'nightmare levels' shown in Royal Match advertisements do not actually appear in the game."
+     },
+     {
+      "date": "2026-11-15",
       "rating": 1,
       "store": "google_play",
-      "text": "the ads are very obviously fake, one ad shows the \"save the king\" levels on a blurred website."
-     },
-     {
-      "date": "2026-11-14",
-      "rating": 1,
-      "store": "app_store",
-      "text": "Boring. This game was advertised as a game where you are saving the king but all I’m doing is matching shapes"
-     },
-     {
-      "date": "2026-11-13",
-      "rating": 3,
-      "store": "app_store",
-      "text": "Needs more. I like the game. I’d play it more if there was more levels of saving the king."
+      "text": "not as the ad about saving the king so I don't like it my opinion pls"
      }
     ],
     "boring": [
      {
-      "date": "2026-11-14",
-      "rating": 1,
+      "date": "2026-11-21",
+      "rating": 2,
       "store": "google_play",
-      "text": "Extremely boring and repetitive. The game offers the same tasks and challenges over and over again, with nothing new or exciting to keep players interested. I…"
+      "text": "Fun game but too expensive, and not fun if you don't spend money. In addition to that, the ads they run in other games and apps are ridiculously long and…"
      },
      {
-      "date": "2026-11-14",
+      "date": "2026-11-18",
+      "rating": 1,
+      "store": "google_play",
+      "text": "A review? The definition of tedious."
+     },
+     {
+      "date": "2026-11-15",
       "rating": 5,
       "store": "google_play",
-      "text": "The game is really good, but the higher levels become very difficult, which makes the game frustrating and boring. Please make the game easier and reduce the…"
-     },
-     {
-      "date": "2026-11-14",
-      "rating": 1,
-      "store": "app_store",
-      "text": "Boring. This game was advertised as a game where you are saving the king but all I’m doing is matching shapes"
+      "text": "it's keeps me busy when am bored and idle"
      }
     ],
     "bugs": [
+     {
+      "date": "2026-11-18",
+      "rating": 2,
+      "store": "google_play",
+      "text": "I noticed alot of glitches lately especially when opening game doesn't work unless I go through play store and hit play button. still doing the same whe I open…"
+     },
+     {
+      "date": "2026-11-17",
+      "rating": 2,
+      "store": "google_play",
+      "text": "game was fun until you had to buy packs to keep going. now playing other games the ads are annoying and crash my other apps"
+     },
      {
       "date": "2026-11-13",
       "rating": 2,
       "store": "app_store",
       "text": "Glitch at times. Game will glitch and make you lose"
-     },
-     {
-      "date": "2026-11-13",
-      "rating": 1,
-      "store": "app_store",
-      "text": "WTH. Ever since the update now, no matter how many levels I beat it says I am not participating in the team tournament. 😩😩😩"
-     },
-     {
-      "date": "2026-11-13",
-      "rating": 4,
-      "store": "app_store",
-      "text": "Problem. Hi,my game has a trouble,when i turn on my net the game doesn't update and I can't use the benefit of a game.what can i do?!"
      }
     ],
     "story_building": [
+     {
+      "date": "2026-11-20",
+      "rating": 5,
+      "store": "google_play",
+      "text": "This is very best game I have ever played better than candy crush saga and I love in this game is that is king's nightmare and I love also to design Robert…"
+     },
      {
       "date": "2026-11-14",
       "rating": 5,
@@ -543,12 +549,6 @@
       "rating": 5,
       "store": "app_store",
       "text": "So good. This was a great game there's so many areas levels mini games and so much more"
-     },
-     {
-      "date": "2026-10-27",
-      "rating": 5,
-      "store": "app_store",
-      "text": "👑 A Fun and Addictive Puzzle Game! 💗. ⭐⭐⭐⭐⭐ Royal Match is such a fun and addictive game! I love solving the puzzles, unlocking new areas, and decorating the…"
      }
     ]
    }
@@ -557,27 +557,27 @@
    "key": "royal_kingdom",
    "name": "Royal Kingdom",
    "studio": "Dream Games",
-   "n": 3018,
-   "n_neg": 1280,
-   "n_pos": 1530,
-   "avg_rating": 3.21,
+   "n": 3513,
+   "n_neg": 1348,
+   "n_pos": 1936,
+   "avg_rating": 3.36,
    "by_store": {
     "app_store": 2048,
-    "google_play": 970
+    "google_play": 1465
    },
    "neg": {
-    "ad_mismatch": 33.1,
-    "save_king": 9.2,
-    "money": 21.6,
-    "difficulty": 10.4,
-    "boring": 8.0,
-    "bugs": 1.5
+    "ad_mismatch": 32.3,
+    "save_king": 9.3,
+    "money": 21.1,
+    "difficulty": 10.2,
+    "boring": 7.8,
+    "bugs": 1.4
    },
    "pos": {
-    "fun": 52.6,
-    "relaxing": 3.8,
-    "no_ads": 6.2,
-    "story_building": 1.0
+    "fun": 49.8,
+    "relaxing": 3.5,
+    "no_ads": 5.9,
+    "story_building": 0.9
    },
    "monthly": [
     {
@@ -813,225 +813,225 @@
     },
     {
      "month": "2026-11",
-     "n": 1105,
-     "n_neg": 218,
-     "n_pos": 850,
-     "avg_rating": 4.14,
+     "n": 1600,
+     "n_neg": 286,
+     "n_pos": 1256,
+     "avg_rating": 4.2,
      "neg": {
-      "ad_mismatch": 19.7,
-      "save_king": 7.8,
-      "money": 28.4,
-      "difficulty": 15.6,
-      "boring": 3.2,
-      "bugs": 1.4
+      "ad_mismatch": 18.9,
+      "save_king": 8.4,
+      "money": 24.5,
+      "difficulty": 13.6,
+      "boring": 3.5,
+      "bugs": 1.0
      },
      "pos": {
-      "fun": 42.6,
-      "relaxing": 2.9,
-      "no_ads": 3.4,
-      "story_building": 0.8
+      "fun": 41.6,
+      "relaxing": 2.8,
+      "no_ads": 3.8,
+      "story_building": 0.6
      }
     }
    ],
    "quotes": {
     "fun": [
      {
-      "date": "2026-11-15",
-      "rating": 2,
-      "store": "google_play",
-      "text": "Gameplay not as advertised. Advertised as having to match puzzles to help the king escape dangers presented on the screen. Instead, player just matches puzzles…"
-     },
-     {
-      "date": "2026-11-14",
-      "rating": 1,
-      "store": "app_store",
-      "text": "Don’t even get started. I played for a while, and it was fun, but then the game seems to target you and gives you nothing to work with and you fail when before…"
-     },
-     {
-      "date": "2026-11-14",
+      "date": "2026-11-22",
       "rating": 5,
-      "store": "app_store",
-      "text": "Royal kingdom. Awesome game and so fun"
+      "store": "google_play",
+      "text": "this game is so fun and challenging"
+     },
+     {
+      "date": "2026-11-22",
+      "rating": 5,
+      "store": "google_play",
+      "text": "it is really fun I would recommend this game to all of you guys"
+     },
+     {
+      "date": "2026-11-22",
+      "rating": 5,
+      "store": "google_play",
+      "text": "This might be the best game I've ever played in my life. The small, tiny puzzles and the amount of movements you get to play each round is perfect, and the…"
      }
     ],
     "no_ads": [
      {
-      "date": "2026-11-14",
-      "rating": 1,
-      "store": "google_play",
-      "text": "it's true there are no adds, but after you reach level 50, the levels get progressively more difficult, you run out of moves rapidly, power ups don't really…"
-     },
-     {
-      "date": "2026-11-14",
+      "date": "2026-11-21",
       "rating": 5,
       "store": "google_play",
-      "text": "This game should be the standard every game strives to create. It's fun, easy, and there are no ads interrupting your gameplay every 2 minutes. absolutely…"
+      "text": "no ads!!! thank you thank you thank you"
      },
      {
-      "date": "2026-11-14",
+      "date": "2026-11-21",
       "rating": 5,
       "store": "google_play",
-      "text": "This game is fun and visually appealing. No ads!!!"
+      "text": "no ads! unless you want to replay a challenge, which is fair, IMO"
+     },
+     {
+      "date": "2026-11-21",
+      "rating": 5,
+      "store": "google_play",
+      "text": "Love that there is no ads"
      }
     ],
     "money": [
      {
-      "date": "2026-11-14",
-      "rating": 1,
-      "store": "app_store",
-      "text": "Royal Match is better!!!. I was persuaded to play this game by several members of my group in Royal Match and I must say, I wish FOMO was not a thing anymore.…"
+      "date": "2026-11-22",
+      "rating": 5,
+      "store": "google_play",
+      "text": "enjoyable! able to complete all levels without spending money."
      },
      {
-      "date": "2026-11-14",
-      "rating": 1,
+      "date": "2026-11-21",
+      "rating": 3,
       "store": "google_play",
-      "text": "iv spent loads of money on this game, and won't be spending a penny more, its an absolute joke and a total fix, every single time I get my auto super electro…"
+      "text": "There are lots of good things about this game, but it's really hard to focus on those things when you know the game is designed to frustrate you into opening…"
      },
      {
-      "date": "2026-11-14",
-      "rating": 2,
+      "date": "2026-11-21",
+      "rating": 1,
       "store": "google_play",
-      "text": "fun for a little but but goes pay to win after a while with arbitrary levels that can't possibly be completed without powerups. Or levels that start with so…"
+      "text": "Scam. After 1 week I'm gonna delete it. It's there just to steal money out of your pocket. What you see in the advertisments is not the gameplay at all. The…"
      }
     ],
     "difficulty": [
      {
-      "date": "2026-11-14",
-      "rating": 1,
+      "date": "2026-11-21",
+      "rating": 3,
       "store": "google_play",
-      "text": "this game is design to keep in your hand for as long as possible because the levels are almost impossible to play"
+      "text": "There are lots of good things about this game, but it's really hard to focus on those things when you know the game is designed to frustrate you into opening…"
      },
      {
-      "date": "2026-11-14",
+      "date": "2026-11-21",
       "rating": 1,
       "store": "google_play",
-      "text": "it's true there are no adds, but after you reach level 50, the levels get progressively more difficult, you run out of moves rapidly, power ups don't really…"
+      "text": "too many options , not enough moves, not fair 😕. bad enough to enjoy the game."
      },
      {
-      "date": "2026-11-13",
-      "rating": 1,
+      "date": "2026-11-20",
+      "rating": 3,
       "store": "google_play",
-      "text": "If you like a very hard game, this one's for you, they have made it nearly impossible to progress without spending money, many people on my team have already…"
+      "text": "Yes, the game does not have ads. However, you will hit a wall where it's nearly impossible to progress without spending real money. Most of the puzzles are…"
      }
     ],
     "ad_mismatch": [
      {
-      "date": "2026-11-15",
-      "rating": 2,
-      "store": "google_play",
-      "text": "Gameplay not as advertised. Advertised as having to match puzzles to help the king escape dangers presented on the screen. Instead, player just matches puzzles…"
-     },
-     {
-      "date": "2026-11-14",
+      "date": "2026-11-21",
       "rating": 1,
       "store": "google_play",
-      "text": "I give you 5 out of 5 points for the cool ads in which you lie to the public that they are downloading the wrong game... Please stop fooling the public, we…"
+      "text": "what is on the ad for the game is not what you get"
      },
      {
-      "date": "2026-11-14",
+      "date": "2026-11-21",
       "rating": 1,
       "store": "google_play",
-      "text": "Highly Misleading Advertisement – Don't Download The advertisement shows the king being rescued by pulling pins and protecting him from snakes, falling rocks,…"
+      "text": "guys the add u see on fb,yt is absolutely FAKE!!!"
+     },
+     {
+      "date": "2026-11-20",
+      "rating": 1,
+      "store": "google_play",
+      "text": "lie it is not like the ad, I didn't get all those adventures that the ad showed"
      }
     ],
     "save_king": [
      {
-      "date": "2026-11-14",
-      "rating": 1,
-      "store": "app_store",
-      "text": "Horrible. You never get to save the king. This game is a sham and it should be pulled from the App Store because it is totaling misleading."
-     },
-     {
-      "date": "2026-11-14",
-      "rating": 3,
-      "store": "google_play",
-      "text": "Just another match 3 game. no stones ro rescue him from"
-     },
-     {
-      "date": "2026-11-14",
+      "date": "2026-11-21",
       "rating": 1,
       "store": "google_play",
-      "text": "It's only one or 2 levels where you save the king the rest is a cheap and sucky candy crush"
+      "text": "Another deepfake about saving the king games. You're push me into an endless candycrush-esque game and castle building before you can get into a single save…"
+     },
+     {
+      "date": "2026-11-21",
+      "rating": 1,
+      "store": "google_play",
+      "text": "DON'T BE FOOL ON THIS APP THIS APP WAS NOTHING AS IT SHOW'S ON IT'S ADS THERE'S NO SAVING THE KING ONLY PLAYING LIKE CANDY CRUSH I HOPE THIS GAME WILL BE…"
+     },
+     {
+      "date": "2026-11-20",
+      "rating": 2,
+      "store": "google_play",
+      "text": "saw it advertised on a game and it is nothing as it was advertised. the king isn't trapped and dragons trying to get it. I don't literally save the king.…"
      }
     ],
     "relaxing": [
      {
-      "date": "2026-11-13",
-      "rating": 5,
+      "date": "2026-11-21",
+      "rating": 3,
       "store": "google_play",
-      "text": "The graphics is so amazing, UI is cool and the adventure's are top notch. You'll rarely see this kind of a relaxing game, and it's nerves friendly (which…"
+      "text": "There are lots of good things about this game, but it's really hard to focus on those things when you know the game is designed to frustrate you into opening…"
      },
      {
-      "date": "2026-11-13",
+      "date": "2026-11-21",
       "rating": 5,
       "store": "google_play",
-      "text": "very good game and mind relax 🥰🥰"
+      "text": "stress reliever, commendable game bye pugna, play oh Hoopa hou hone sorry.\\nManila be and I start played"
      },
      {
-      "date": "2026-11-13",
+      "date": "2026-11-19",
       "rating": 5,
       "store": "google_play",
-      "text": "this game make me feel relax and enjoy 😍"
+      "text": "very fun, very relaxing, you really should try this game 😉"
      }
     ],
     "boring": [
      {
-      "date": "2026-11-15",
+      "date": "2026-11-21",
+      "rating": 1,
+      "store": "google_play",
+      "text": "not what the ads show, super boring game, super easy"
+     },
+     {
+      "date": "2026-11-18",
+      "rating": 1,
+      "store": "google_play",
+      "text": "I cannot understand the high ratings on this game. it's basically candy crush but not even as good. They put some weird storyline but then every level is just…"
+     },
+     {
+      "date": "2026-11-17",
       "rating": 5,
       "store": "google_play",
-      "text": "before I thought this game was boring but now I swear it's very funny"
-     },
-     {
-      "date": "2026-11-14",
-      "rating": 1,
-      "store": "app_store",
-      "text": "Royal Match is better!!!. I was persuaded to play this game by several members of my group in Royal Match and I must say, I wish FOMO was not a thing anymore.…"
-     },
-     {
-      "date": "2026-11-13",
-      "rating": 1,
-      "store": "google_play",
-      "text": "The game itself could be good, but as it is getting gradually harder and the lower level stages are not available once you completed them, after a while it…"
+      "text": "I just started, but I'm really enjoying myself. I'm always in a hospital and really, really bored. So this is keeping me entertained, i'm gonna have to tell…"
      }
     ],
     "bugs": [
      {
-      "date": "2026-11-14",
-      "rating": 1,
-      "store": "google_play",
-      "text": "game was fun to start then all the sudden you get levels that unless you get a perfect cascade your not beating it unless you spend real money. I spent a week…"
-     },
-     {
-      "date": "2026-11-12",
+      "date": "2026-11-20",
       "rating": 3,
-      "store": "app_store",
-      "text": "It’s fun but has literally become impossible. I’ve been playing the game for a while & it’s immense fun to pass time, however once you get to a certain level…"
+      "store": "google_play",
+      "text": "love the game, just wish it would stop crashing back to my home screen. it's killing my phone trying to reload repeatedly."
      },
      {
-      "date": "2026-11-11",
+      "date": "2026-11-19",
       "rating": 5,
-      "store": "app_store",
-      "text": "It’s amazing just one bug. Why do we need to get to level 21 just to get a team and level 41 to start getting cards but other then that it’s amazing Update…"
+      "store": "google_play",
+      "text": "chat doesn't work. I know no swearing or lust but I didn't know no personal contact"
+     },
+     {
+      "date": "2026-11-17",
+      "rating": 5,
+      "store": "google_play",
+      "text": "Royal Kingdom is a well designed with great looking characters and backgrounds gameplay is fun entertaining as build up castle and it's kingdom. Thank you for…"
      }
     ],
     "story_building": [
+     {
+      "date": "2026-11-20",
+      "rating": 5,
+      "store": "google_play",
+      "text": "Best games ever it literally says no ads, hands dow to that I'll be frankly here i wanted to be a Game Tester. so far this gme is fun overall the event, power…"
+     },
+     {
+      "date": "2026-11-18",
+      "rating": 1,
+      "store": "google_play",
+      "text": "I cannot understand the high ratings on this game. it's basically candy crush but not even as good. They put some weird storyline but then every level is just…"
+     },
      {
       "date": "2026-11-13",
       "rating": 5,
       "store": "google_play",
       "text": "Great music, story line, graphics and voice acting. Fun and interesting."
-     },
-     {
-      "date": "2026-11-11",
-      "rating": 1,
-      "store": "google_play",
-      "text": "after playing level one i am uninstaling this game it is a fraud fake advertising it just like candy crush game with different dress and story"
-     },
-     {
-      "date": "2026-11-09",
-      "rating": 5,
-      "store": "google_play",
-      "text": "It just like Royal match but with a story!"
      }
     ]
    }
@@ -1040,27 +1040,27 @@
    "key": "candy_crush",
    "name": "Candy Crush Saga",
    "studio": "King",
-   "n": 3033,
-   "n_neg": 1127,
-   "n_pos": 1652,
-   "avg_rating": 3.35,
+   "n": 3510,
+   "n_neg": 1193,
+   "n_pos": 2051,
+   "avg_rating": 3.48,
    "by_store": {
     "app_store": 2038,
-    "google_play": 995
+    "google_play": 1472
    },
    "neg": {
     "ad_mismatch": 1.2,
     "save_king": 0.1,
-    "money": 29.3,
-    "difficulty": 19.8,
+    "money": 28.6,
+    "difficulty": 19.0,
     "boring": 4.4,
-    "bugs": 17.5
+    "bugs": 16.8
    },
    "pos": {
-    "fun": 50.5,
-    "relaxing": 6.4,
-    "no_ads": 1.9,
-    "story_building": 0.1
+    "fun": 49.2,
+    "relaxing": 5.6,
+    "no_ads": 1.7,
+    "story_building": 0.0
    },
    "monthly": [
     {
@@ -1296,22 +1296,22 @@
     },
     {
      "month": "2026-11",
-     "n": 1130,
-     "n_neg": 163,
-     "n_pos": 912,
-     "avg_rating": 4.27,
+     "n": 1607,
+     "n_neg": 229,
+     "n_pos": 1311,
+     "avg_rating": 4.29,
      "neg": {
-      "ad_mismatch": 0.6,
-      "save_king": 0.6,
-      "money": 17.8,
-      "difficulty": 12.3,
+      "ad_mismatch": 0.4,
+      "save_king": 0.4,
+      "money": 17.5,
+      "difficulty": 10.5,
       "boring": 3.1,
-      "bugs": 6.1
+      "bugs": 5.7
      },
      "pos": {
-      "fun": 41.8,
-      "relaxing": 4.1,
-      "no_ads": 1.1,
+      "fun": 42.3,
+      "relaxing": 3.5,
+      "no_ads": 0.9,
       "story_building": 0.0
      }
     }
@@ -1319,142 +1319,142 @@
    "quotes": {
     "money": [
      {
-      "date": "2026-11-14",
+      "date": "2026-11-21",
       "rating": 1,
       "store": "google_play",
-      "text": "My friend who teach psychology says games like candy crush takes help of scientists to make people spend more time on it. it's addiction like nicotine or…"
+      "text": "Look, we all know they make these levels basically unwinnable to get you to spend money and I'd probably actually spend money because I've spent a ton of time…"
      },
      {
-      "date": "2026-11-14",
+      "date": "2026-11-21",
       "rating": 1,
       "store": "google_play",
-      "text": "this game give money cross the level this game is too much hard very bad game"
+      "text": "uninstalled! I used to love this game but the game qpp lately is becoming more greedy if $ 🥴 that you WILL NEED TO SPEND GOLD TO BE ABLE TO FINISHED IN SO MANY…"
      },
      {
-      "date": "2026-11-14",
+      "date": "2026-11-21",
       "rating": 1,
       "store": "google_play",
-      "text": "Candy Crush is becoming frustrating rather than enjoyable. The levels are extremely difficult, but the number of moves is limited. There are no extra moves or…"
+      "text": "at a certain point the game is just luck and your ability to buy gold to purchase bonuses. certain levels are not winnable without bonuses. this is a pay to…"
      }
     ],
     "fun": [
      {
-      "date": "2026-11-15",
-      "rating": 4,
+      "date": "2026-11-22",
+      "rating": 5,
       "store": "google_play",
-      "text": "this game is so good, no boring"
+      "text": "I still want to play candy crush. Please update it. Because it's so good. I'm getting a camp pass. Please update it. Thank you."
      },
      {
-      "date": "2026-11-14",
-      "rating": 2,
-      "store": "app_store",
-      "text": "Best game ever. Best game ever!"
+      "date": "2026-11-22",
+      "rating": 5,
+      "store": "google_play",
+      "text": "Awesome amazing 😍 no complaints 😃 at level 283 now currently still playing 🎴"
      },
      {
-      "date": "2026-11-14",
-      "rating": 1,
+      "date": "2026-11-22",
+      "rating": 5,
       "store": "google_play",
-      "text": "My friend who teach psychology says games like candy crush takes help of scientists to make people spend more time on it. it's addiction like nicotine or…"
+      "text": "Hard time trying to put this game down! So much fun. Everyone should try it!"
      }
     ],
     "difficulty": [
      {
-      "date": "2026-11-14",
-      "rating": 4,
+      "date": "2026-11-21",
+      "rating": 5,
       "store": "google_play",
-      "text": "This game is really very good but sometimes I get stuck on some level and I get very sad, right now I am at 9320 I am playing but earlier I used to get extra…"
+      "text": "Good Game with some harder levels to Master before passing them..."
      },
      {
-      "date": "2026-11-14",
+      "date": "2026-11-20",
       "rating": 1,
       "store": "google_play",
-      "text": "Candy Crush is becoming frustrating rather than enjoyable. The levels are extremely difficult, but the number of moves is limited. There are no extra moves or…"
+      "text": "stuck at level 6014, needed gold to have more moves to play.."
      },
      {
-      "date": "2026-11-14",
-      "rating": 1,
+      "date": "2026-11-20",
+      "rating": 2,
       "store": "google_play",
-      "text": "this app is not the original Candy Crush Saga App . this app is so rigged that the far as you go is a level with all of these real red red stars that are…"
+      "text": "ads are too long and impossible to skip and or end!!!"
      }
     ],
     "boring": [
+     {
+      "date": "2026-11-20",
+      "rating": 5,
+      "store": "google_play",
+      "text": "your one day is boring so why you Wait pls download this game and be happy with your boring day this game is actually a better' game to be filled... happiness…"
+     },
+     {
+      "date": "2026-11-19",
+      "rating": 1,
+      "store": "google_play",
+      "text": "the game is hard now but the problem comes in bars onlynthe first person won gets 25 to 30 bars whoch u can survive 3 levels only or else u have to buy which…"
+     },
      {
       "date": "2026-11-14",
       "rating": 1,
       "store": "app_store",
       "text": "Repetitive ad. Why do you keep playing the same ad literally thousands of times in a row?"
-     },
-     {
-      "date": "2026-11-14",
-      "rating": 4,
-      "store": "google_play",
-      "text": "Everything's fine except that gold bars are too rare to get and harder levels sometimes takes months to complete when power-ups are scarce. The music that…"
-     },
-     {
-      "date": "2026-11-14",
-      "rating": 3,
-      "store": "google_play",
-      "text": "at rhe beginning, it is a very addoctive game, but once you play at level above 7000, there has been many similar challenges, almost identical form, getting…"
      }
     ],
     "bugs": [
      {
-      "date": "2026-11-14",
+      "date": "2026-11-21",
       "rating": 1,
-      "store": "app_store",
-      "text": "Horrifically and deceptively designed ads. I uninstalled this app because of the horribly designed apps. I really don’t mind ads in free games/apps, but when…"
+      "store": "google_play",
+      "text": "I used to love candy crush and got to almost twenty thousand games. At that point I reloaded the game because there was so many ad glitches, and so many pop…"
      },
      {
-      "date": "2026-11-14",
+      "date": "2026-11-20",
       "rating": 1,
-      "store": "app_store",
-      "text": "Gold bars. I never received my gold bars for winning the championship race on level 17270 I want my gold bars"
+      "store": "google_play",
+      "text": "Ther game have a bug everytime after watching an ad the screen goes black and I have to restart the game and lose my life"
      },
      {
-      "date": "2026-11-13",
-      "rating": 3,
-      "store": "app_store",
-      "text": "Rewards not loading. With this lasted update my rewards are not being saved to use."
+      "date": "2026-11-19",
+      "rating": 2,
+      "store": "google_play",
+      "text": "Fun 🙂😀...... just lost all my progress, goodies and money spent, just lost my progress again................."
      }
     ],
     "no_ads": [
+     {
+      "date": "2026-11-20",
+      "rating": 5,
+      "store": "google_play",
+      "text": "best offline And online game 🖤🖤"
+     },
+     {
+      "date": "2026-11-20",
+      "rating": 5,
+      "store": "google_play",
+      "text": "best game no ads in this game lovly"
+     },
      {
       "date": "2026-11-13",
       "rating": 5,
       "store": "google_play",
       "text": "One of the Best, The Best Offline Game, what, you wanna see my level?? Hold my lollipop 🍭🍭"
-     },
-     {
-      "date": "2026-11-12",
-      "rating": 5,
-      "store": "google_play",
-      "text": "I like that there is no ads!!! I can play my game and listen to my audiobooks without constant interruption"
-     },
-     {
-      "date": "2026-11-12",
-      "rating": 5,
-      "store": "google_play",
-      "text": "Very good for boring and no wifi times...."
      }
     ],
     "relaxing": [
      {
-      "date": "2026-11-14",
+      "date": "2026-11-20",
       "rating": 5,
       "store": "google_play",
-      "text": "fun 😂 enjoyable?!! Great? relaxing!!!!!!!!stress reliever...exciting.!! Having fun!"
+      "text": "Playing the game helps me feel a little relaxed and refreshed. But the problem is that I'm spending too much money on it. What should I do? 🤔🤔😬😬"
      },
      {
-      "date": "2026-11-13",
-      "rating": 5,
+      "date": "2026-11-20",
+      "rating": 1,
       "store": "google_play",
-      "text": "best game ever its really relaxing to play"
+      "text": "Yeah, I wish it was a soft brain game."
      },
      {
-      "date": "2026-11-13",
+      "date": "2026-11-20",
       "rating": 5,
       "store": "google_play",
-      "text": "I love it ,when i got depressed i open candy crush it will relax me now i am at 2089 level when i go high it will enjoy me i guess thank you for the game"
+      "text": "The best game I ever played 👍🏽👍🏽👍🏽👍🏽👍🏽 highly recommended wonderful mind blowing 🤯🤯 EXCELLENT, very wonderful game keeps my mind simulated... Outstanding great…"
      }
     ],
     "ad_mismatch": [
@@ -1505,27 +1505,27 @@
    "key": "homescapes",
    "name": "Homescapes",
    "studio": "Playrix",
-   "n": 2653,
-   "n_neg": 1117,
-   "n_pos": 1311,
-   "avg_rating": 3.14,
+   "n": 2783,
+   "n_neg": 1178,
+   "n_pos": 1376,
+   "avg_rating": 3.13,
    "by_store": {
     "app_store": 2050,
-    "google_play": 603
+    "google_play": 733
    },
    "neg": {
-    "ad_mismatch": 13.2,
+    "ad_mismatch": 12.6,
     "save_king": 0.0,
-    "money": 30.4,
-    "difficulty": 23.8,
-    "boring": 6.0,
-    "bugs": 6.1
+    "money": 31.2,
+    "difficulty": 25.0,
+    "boring": 6.2,
+    "bugs": 5.9
    },
    "pos": {
-    "fun": 59.7,
-    "relaxing": 4.7,
+    "fun": 58.9,
+    "relaxing": 4.6,
     "no_ads": 5.4,
-    "story_building": 3.7
+    "story_building": 3.6
    },
    "monthly": [
     {
@@ -1761,168 +1761,174 @@
     },
     {
      "month": "2026-11",
-     "n": 469,
-     "n_neg": 202,
-     "n_pos": 242,
-     "avg_rating": 3.16,
+     "n": 599,
+     "n_neg": 263,
+     "n_pos": 307,
+     "avg_rating": 3.15,
      "neg": {
-      "ad_mismatch": 2.5,
+      "ad_mismatch": 2.3,
       "save_king": 0.0,
-      "money": 43.6,
-      "difficulty": 41.1,
-      "boring": 4.0,
-      "bugs": 3.5
+      "money": 44.1,
+      "difficulty": 42.6,
+      "boring": 5.3,
+      "bugs": 3.4
      },
      "pos": {
-      "fun": 38.4,
+      "fun": 39.4,
       "relaxing": 2.9,
-      "no_ads": 2.1,
-      "story_building": 1.7
+      "no_ads": 2.6,
+      "story_building": 2.0
      }
     }
    ],
    "quotes": {
     "difficulty": [
      {
-      "date": "2026-11-14",
+      "date": "2026-11-22",
       "rating": 1,
-      "store": "app_store",
-      "text": "Fun game until ….. The company appears to have increasingly designed this game around encouraging players to spend money in order to advance through certain…"
+      "store": "google_play",
+      "text": "last update very hard to play"
      },
      {
-      "date": "2026-11-14",
+      "date": "2026-11-22",
       "rating": 1,
-      "store": "app_store",
-      "text": "Latest Update Breaks The Game. Hate the latest update. Way too difficult. Too many obstacles to clear. Not enough chances. Have to use tons of boosters. Even…"
+      "store": "google_play",
+      "text": "I've been playing for years and max out the levels each week, but it's become horrible over the last few months. I've blown through hundreds of thousands of…"
      },
      {
-      "date": "2026-11-14",
-      "rating": 5,
-      "store": "app_store",
-      "text": "Greedy Developers. **** IF YOU WANT THE REAL PICTURE OF THIS GAME LOOK FOR THE 1 star reviews ****Yesterday I played my first Ultra Hard level! You could spend…"
+      "date": "2026-11-21",
+      "rating": 1,
+      "store": "google_play",
+      "text": "The game starts off amazing, then they make levels so hard that you can't complete for days. Reading comments on your Facebook page from long term players this…"
      }
     ],
     "fun": [
      {
-      "date": "2026-11-15",
+      "date": "2026-11-21",
+      "rating": 1,
+      "store": "google_play",
+      "text": "The game starts off amazing, then they make levels so hard that you can't complete for days. Reading comments on your Facebook page from long term players this…"
+     },
+     {
+      "date": "2026-11-21",
       "rating": 2,
       "store": "google_play",
-      "text": "Ive had this game for years and its very nice and relaxing, its one of my favorite games and I play it almost everyday. This new update low key make it too…"
+      "text": "This game used to be a lot of fun and relaxing, but lately, the levels have become so incredibly hard that they are virtually impossible to pass without…"
      },
      {
-      "date": "2026-11-14",
+      "date": "2026-11-21",
       "rating": 1,
-      "store": "app_store",
-      "text": "Fun game until ….. The company appears to have increasingly designed this game around encouraging players to spend money in order to advance through certain…"
-     },
-     {
-      "date": "2026-11-14",
-      "rating": 1,
-      "store": "app_store",
-      "text": "Used to Love This Game. I have played this game for years. Recently, the developers have been on some strange kick to “keep it fresh.” They are changing…"
+      "store": "google_play",
+      "text": "Don't waste your time (or money) on this game. I started playing in late 2024. The game was fun, engaging and the prices for extras were reasonable. The…"
      }
     ],
     "money": [
      {
-      "date": "2026-11-15",
+      "date": "2026-11-22",
       "rating": 1,
       "store": "google_play",
-      "text": "greedy, money hungry game."
+      "text": "I've been playing for years and max out the levels each week, but it's become horrible over the last few months. I've blown through hundreds of thousands of…"
      },
      {
-      "date": "2026-11-14",
-      "rating": 1,
-      "store": "app_store",
-      "text": "Fun game until ….. The company appears to have increasingly designed this game around encouraging players to spend money in order to advance through certain…"
+      "date": "2026-11-21",
+      "rating": 2,
+      "store": "google_play",
+      "text": "This game used to be a lot of fun and relaxing, but lately, the levels have become so incredibly hard that they are virtually impossible to pass without…"
      },
      {
-      "date": "2026-11-14",
+      "date": "2026-11-21",
       "rating": 1,
-      "store": "app_store",
-      "text": "Latest Update Breaks The Game. Hate the latest update. Way too difficult. Too many obstacles to clear. Not enough chances. Have to use tons of boosters. Even…"
+      "store": "google_play",
+      "text": "Don't waste your time (or money) on this game. I started playing in late 2024. The game was fun, engaging and the prices for extras were reasonable. The…"
      }
     ],
     "bugs": [
      {
-      "date": "2026-11-14",
-      "rating": 1,
-      "store": "app_store",
-      "text": "Fun game until ….. The company appears to have increasingly designed this game around encouraging players to spend money in order to advance through certain…"
+      "date": "2026-11-19",
+      "rating": 2,
+      "store": "google_play",
+      "text": "eventnya makin sedikit, tiap pemain bisa beda beda ada yang dapat ekspedisi dan ada yg tidak. banyak task yg rewardnya semakin sedikit (efisiensi kah?). it…"
      },
      {
-      "date": "2026-11-13",
+      "date": "2026-11-18",
+      "rating": 5,
+      "store": "google_play",
+      "text": "the game is great but has a bug where the characters became invisible with only the speech bubbles showing, so plz fix this bug"
+     },
+     {
+      "date": "2026-11-16",
       "rating": 1,
       "store": "google_play",
-      "text": "i think there is a glitch after the update. i was playing certain level last night. then i woke find the game updated itself and became so hard to play . new…"
-     },
-     {
-      "date": "2026-11-10",
-      "rating": 1,
-      "store": "app_store",
-      "text": "Buggy game. Instantly put me in an event that I didn’t want to do, and then removed the exit button, on top of that they made it near impossible to find the…"
+      "text": "I have played for EIGHT years it used to be amazing but now unplayable, boring, overstimulating and buggy. Oh and a huge money grab. do not get this game"
      }
     ],
     "relaxing": [
      {
-      "date": "2026-11-15",
+      "date": "2026-11-21",
       "rating": 2,
       "store": "google_play",
-      "text": "Ive had this game for years and its very nice and relaxing, its one of my favorite games and I play it almost everyday. This new update low key make it too…"
+      "text": "This game used to be a lot of fun and relaxing, but lately, the levels have become so incredibly hard that they are virtually impossible to pass without…"
      },
      {
-      "date": "2026-11-13",
-      "rating": 1,
-      "store": "google_play",
-      "text": "disappointed. I've played this game for about a decade. it was the perfect game to shut down mentally and just relax. I could even enjoy a TV show/movie while…"
-     },
-     {
-      "date": "2026-11-11",
+      "date": "2026-11-20",
       "rating": 2,
-      "store": "app_store",
-      "text": "Levels. Look this game CAN be fun and relaxing… BUT PLEASE, either make it where “one shot” levels don’t screw up your win streak rewards, or take out the…"
+      "store": "google_play",
+      "text": "I understand they make their money by you spending money in the game. However, players who don't spend money are often giving lives to others and encouraging…"
+     },
+     {
+      "date": "2026-11-17",
+      "rating": 5,
+      "store": "google_play",
+      "text": "BETTER THAN GARDENSCAPES to be honest with YAALL this looks. good and decorations are way too good 👍👍 I mean Best relaxing game ever even though it gets hard…"
      }
     ],
     "boring": [
      {
-      "date": "2026-11-12",
-      "rating": 2,
-      "store": "app_store",
-      "text": "Scavenger hunts- boring. I miss being able to decorate with seasonal holiday decor. The furniture available now is boring and lack excitement. It’s too bad, I…"
-     },
-     {
-      "date": "2026-11-12",
-      "rating": 2,
-      "store": "app_store",
-      "text": "Recent changes. Where are all the “mini” challenges that were within the game? There were opportunities to win coins, cards, power ups. The number of coins…"
-     },
-     {
-      "date": "2026-11-08",
+      "date": "2026-11-21",
       "rating": 1,
       "store": "google_play",
-      "text": "it's ugly game boring the the move is out of move 😭😭😭"
+      "text": "The game starts off amazing, then they make levels so hard that you can't complete for days. Reading comments on your Facebook page from long term players this…"
+     },
+     {
+      "date": "2026-11-20",
+      "rating": 5,
+      "store": "google_play",
+      "text": "I love the game at first I thought it would get boring like Tetra's or something. But it is nothing like. There is a lot more too it. I come across new and…"
+     },
+     {
+      "date": "2026-11-19",
+      "rating": 2,
+      "store": "google_play",
+      "text": "eventnya makin sedikit, tiap pemain bisa beda beda ada yang dapat ekspedisi dan ada yg tidak. banyak task yg rewardnya semakin sedikit (efisiensi kah?). it…"
      }
     ],
     "story_building": [
      {
-      "date": "2026-11-13",
-      "rating": 4,
-      "store": "google_play",
-      "text": "Great game. Gives you a sense of accomplishment because you get to decorate the house. Two things I'd like to point out: (1) The level difficulties are…"
-     },
-     {
-      "date": "2026-11-12",
+      "date": "2026-11-21",
       "rating": 2,
-      "store": "app_store",
-      "text": "Scavenger hunts- boring. I miss being able to decorate with seasonal holiday decor. The furniture available now is boring and lack excitement. It’s too bad, I…"
+      "store": "google_play",
+      "text": "No more mansion renovation. Not fun anymore."
      },
      {
-      "date": "2026-11-12",
-      "rating": 1,
-      "store": "app_store",
-      "text": "⭐ 1/5 — Misleading and Disappointing. I downloaded Homescapes after gardenscapes because I enjoy games where you renovate and decorate a house. But after…"
+      "date": "2026-11-19",
+      "rating": 3,
+      "store": "google_play",
+      "text": "Edit: I enjoyed this game but I had to uninstall it as the cost was just way too pricey for a senior citizen on fixed income. On the side game, to get the…"
+     },
+     {
+      "date": "2026-11-18",
+      "rating": 5,
+      "store": "google_play",
+      "text": "Very fun and full of story..... Also have mini games just like we want different games in one.🥳🥳"
      }
     ],
     "ad_mismatch": [
+     {
+      "date": "2026-11-17",
+      "rating": 1,
+      "store": "google_play",
+      "text": "Misleading ads that do not have anything to do with actual game play. the actual game is a match game where you complete levels for stars to unlock sections to…"
+     },
      {
       "date": "2026-11-11",
       "rating": 1,
@@ -1934,32 +1940,26 @@
       "rating": 1,
       "store": "google_play",
       "text": "starts out great but doing those matches just aint cracked up to what it looks like and levels get harder to complete when all u want to do is decorate and or…"
-     },
-     {
-      "date": "2026-11-09",
-      "rating": 1,
-      "store": "app_store",
-      "text": "FALSE AD. Please do not believe the Ad it’s false, I’ve been playing this game for years, and what the ad is showing I’ve never played that in this game!!!!…"
      }
     ],
     "no_ads": [
      {
-      "date": "2026-11-07",
-      "rating": 4,
-      "store": "google_play",
-      "text": "this game is so amazing! its relaxing,no ads,and free i love how your suoppose to do fun puzzels and clean and deacorate the house of your own choice i…"
-     },
-     {
-      "date": "2026-11-07",
-      "rating": 4,
-      "store": "google_play",
-      "text": "it's good, i like the game. But I downloaded this games for to play when my data was finished. Sometimes this games ask some internet that irritating me I…"
-     },
-     {
-      "date": "2026-11-05",
+      "date": "2026-11-20",
       "rating": 5,
       "store": "google_play",
-      "text": "Favorite game everrrrr!!!!! No ads!"
+      "text": "No ads,plenty of rewards. Great game"
+     },
+     {
+      "date": "2026-11-18",
+      "rating": 4,
+      "store": "google_play",
+      "text": "great for an offline game I just wish their was more to it...maybe a bit of drama or such?"
+     },
+     {
+      "date": "2026-11-17",
+      "rating": 4,
+      "store": "google_play",
+      "text": "so easy and without ads play best timepass game"
      }
     ]
    }
@@ -1984,11 +1984,23 @@
    "kind": "complaint",
    "theme": "difficulty",
    "label": "Too hard / stuck",
-   "now": 37.1,
-   "before": 19.3,
-   "change": 17.8,
-   "n_now": 132,
-   "n_before": 187
+   "now": 41.4,
+   "before": 21.9,
+   "change": 19.5,
+   "n_now": 307,
+   "n_before": 201
+  },
+  {
+   "game": "royal_match",
+   "game_name": "Royal Match",
+   "kind": "complaint",
+   "theme": "money",
+   "label": "Money / pay to win",
+   "now": 50.0,
+   "before": 30.6,
+   "change": 19.4,
+   "n_now": 202,
+   "n_before": 273
   },
   {
    "game": "homescapes",
@@ -1996,11 +2008,11 @@
    "kind": "complaint",
    "theme": "money",
    "label": "Money / pay to win",
-   "now": 47.0,
-   "before": 32.2,
-   "change": 14.8,
-   "n_now": 132,
-   "n_before": 187
+   "now": 42.4,
+   "before": 26.4,
+   "change": 16.0,
+   "n_now": 307,
+   "n_before": 201
   },
   {
    "game": "candy_crush",
@@ -2008,47 +2020,35 @@
    "kind": "complaint",
    "theme": "money",
    "label": "Money / pay to win",
-   "now": 22.2,
-   "before": 34.3,
-   "change": -12.1,
-   "n_now": 135,
-   "n_before": 242
-  },
-  {
-   "game": "royal_match",
-   "game_name": "Royal Match",
-   "kind": "praise",
-   "theme": "no_ads",
-   "label": "No ads in game",
-   "now": 7.8,
-   "before": 18.3,
-   "change": -10.5,
-   "n_now": 387,
-   "n_before": 240
-  },
-  {
-   "game": "royal_match",
-   "game_name": "Royal Match",
-   "kind": "praise",
-   "theme": "relaxing",
-   "label": "Relaxing / brain break",
-   "now": 7.7,
-   "before": 1.2,
-   "change": 6.5,
-   "n_now": 387,
-   "n_before": 240
+   "now": 18.5,
+   "before": 34.1,
+   "change": -15.6,
+   "n_now": 108,
+   "n_before": 233
   },
   {
    "game": "royal_match",
    "game_name": "Royal Match",
    "kind": "complaint",
-   "theme": "bugs",
-   "label": "Bugs / crashes",
+   "theme": "difficulty",
+   "label": "Too hard / stuck",
+   "now": 26.3,
+   "before": 12.6,
+   "change": 13.7,
+   "n_now": 202,
+   "n_before": 273
+  },
+  {
+   "game": "homescapes",
+   "game_name": "Homescapes",
+   "kind": "complaint",
+   "theme": "boring",
+   "label": "Boring / repetitive",
    "now": 4.9,
-   "before": 0.4,
-   "change": 4.5,
-   "n_now": 61,
-   "n_before": 227
+   "before": 1.3,
+   "change": 3.6,
+   "n_now": 307,
+   "n_before": 201
   }
  ]
 }
